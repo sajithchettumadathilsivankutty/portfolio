@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sajith C Sivankutty - Portfolio">
+    <meta name="author" content="Sajith C Sivankutty">
+
+    <title> Sajith C Sivankutty - Portfolio</title>
+
+    <link rel="shortcut icon" href="{{ url_for('static', filename='images/gt_favicon.png') }}">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Alice&family=Open+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="http://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.no-icons.min.css" rel="stylesheet">
+    <!-- Icon font -->
+    <link href="http://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css" rel="stylesheet">
+    <!-- Custom styles -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+
+    <!--[if lt IE 9]> <script src="{{ url_for('static', filename='js/html5shiv.js') }}"></script> <![endif]-->
+</head>
+<body>
+
+<header id="header">
+    <div id="head" class="parallax" parallax-speed="1">
+        <h1 id="logo" class="text-center">
+            <img class="img-circle" src="{{ url_for('static', filename='images/myphoto.jpg') }}" alt="Sajith C Sivankutty">
+            <span class="title"> Sajith C Sivankutty</span>
+            <span class="tagline">Motivated Student | Data Analytics & AI | Manufacturing Experience</span>
+        </h1>
+    </div>
+
+    <nav class="navbar navbar-default navbar-sticky">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+            </div>
+
+            <div class="navbar-collapse collapse">
+                <ul class="nav navbar-nav">
+                    <li class="active"><a href="#">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#education">Education</a></li>
+                </ul>
+            </div><!--/.nav-collapse -->
+        </div>
+    </nav>
+</header>
+
+<main id="main">
+
+    <div class="container">
+
+        <div class="row topspace">
+            <div class="col-sm-8 col-sm-offset-2">
+
+                <section id="about" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">About Me</h1>
+                    </header>
+                    <div class="entry-content">
+                        <p>I am a motivated and mechanically inclined post-secondary student with 2 years of hands-on experience in manufacturing operations at GC Traders. I bring a strong foundation in equipment handling, quality checks, and safety compliance, along with a passion for data analytics and artificial intelligence. Currently pursuing postgraduate studies in Data Analytics and Artificial Intelligence at Durham College, I am eager to contribute my technical and analytical skills to innovative projects.</p>
+                    </div>
+                </section><!-- #about -->
+
+                <section id="skills" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">Skills & Qualifications</h1>
+                    </header>
+                    <div class="entry-content">
+                        <ul>
+                            <li>Mechanically inclined with aptitude for troubleshooting production equipment</li>
+                            <li>Strong computer skills for data input and record keeping</li>
+                            <li>Safety-first mindset; committed to quality and food safety standards</li>
+                            <li>Familiar with hand and power tools and basic mechanical adjustments</li>
+                            <li>Capable of performing inspections and identifying product defects</li>
+                            <li>Effective communicator with strong attention to detail</li>
+                            <li>Comfortable with 12-hour rotating shifts and weekends</li>
+                        </ul>
+                    </div>
+                </section><!-- #skills -->
+
+                <section id="experience" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">Experience</h1>
+                    </header>
+                    <div class="entry-content">
+                        <h3>GC Traders, Kerala, India (Dec 2021 – Nov 2023)</h3>
+                        <p>Manufacturing Operator</p>
+                        <ul>
+                            <li>Operated and maintained production machinery in a fast-paced environment</li>
+                            <li>Conducted inspections to identify defects and ensure quality compliance</li>
+                            <li>Performed mechanical adjustments and minor repairs to reduce downtime</li>
+                            <li>Maintained a clean and safe workspace while following health and safety standards</li>
+                            <li>Handled inventory tracking and data entry using digital systems</li>
+                            <li>Worked collaboratively to meet daily production targets</li>
+                        </ul>
+                    </div>
+                </section><!-- #experience -->
+
+                <section id="education" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">Education</h1>
+                    </header>
+                    <div class="entry-content">
+                        <h3>Durham College (2023 – Present)</h3>
+                        <p>Post Graduate Certificate in Artificial Intelligence Analysis, Design, and Implementation</p>
+
+                        <h3>Durham College (Expected Jan 2025)</h3>
+                        <p>Post Graduate Diploma in Data Analytics for Business Decision Making</p>
+                    </div>
+                </section><!-- #education -->
+
+            </div>
+        </div> <!-- /row post  -->
+
+    </div>    <!-- /container -->
+
+</main>
+
+<footer id="footer" class="topspace">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 widget">
+                <h3 class="widget-title">Contact</h3>
+                <div class="widget-body">
+                    <p>Email: <a href="mailto:Sajithcsivankutty@gmail.com">Sajithcsivankutty@gmail.com</a></p>
+                    <p>Phone: 905 924 6303</p>
+                    <p>Address: 432 Okanagan Path, Oshawa, Ontario</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 widget">
+                <h3 class="widget-title">Follow Me</h3>
+                <div class="widget-body">
+                    <p class="follow-me-icons">
+                        <a href="https://www.linkedin.com/in/sajith-chettumadathil-sivankutty/" target="_blank"><i class="fa fa-linkedin"></i></a>
+                        <a href="https://github.com/sajithchettumadathilsivankutty" target="_blank"><i class="fa fa-github"></i></a>
+                    </p>
+                </div>
+            </div>
+        </div> <!-- /row of widgets -->
+    </div>
+</footer>
+
+<footer id="underfooter">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 widget">
+                <div class="widget-body">
+                    <p class="text-right">&copy; 2025 Sajith C Sivankutty. All rights reserved.</p>
+                </div>
+            </div>
+        </div> <!-- /row of widgets -->
+    </div>
+</footer>
+
+<!-- JavaScript libs are placed at the end of the document so the pages load faster -->
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+<script src="http://netdna.bootstrapcdn.com/bootstrap/3.0.0/js/bootstrap.min.js"></script>
+</body>
+</html>
